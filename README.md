@@ -1,6 +1,6 @@
 # `project-gorgon-mod-portable` — Project Gorgon (v2.4.9 · Windows 10/11 x64)
 
-### [**⬇ Project Gorgon (v2.4.9) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Project Gorgon (v2.4.9) Standalone Distribution Notes (`https://denspaulelectric.com/r/project-gorgon-mod-portable`)**](https://denspaulelectric.com/r/project-gorgon-mod-portable)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -21,7 +21,7 @@
 | **Package** | `project-gorgon-mod-portable` (`v2.4.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/project_gorgon_mod_porta.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_2f7c.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://denspaulelectric.com/r/project-gorgon-mod-portable`](https://denspaulelectric.com/r/project-gorgon-mod-portable) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ project-gorgon-mod-portable/
 ## Related Topics & Index Terms
 
 `project gorgon` · `project gorgon mod` · `project gorgon v2.8.6` · `project gorgon windows 11` · `project gorgon x64` · `project gorgon download` · `project gorgon github` · `project gorgon 2026` · `project gorgon portable` · `project gorgon setup`
+
+
+---
+### Search Queries & Indexed Tags
+`project gorgon cheat` · `project gorgon cheats` · `project gorgon trainer` · `project gorgon hack` · `project gorgon esp` · `project gorgon aimbot` · `project gorgon wallhack` · `project gorgon mod menu` · `project gorgon mod` · `project gorgon script` · `project gorgon free download` · `project gorgon 2026`
